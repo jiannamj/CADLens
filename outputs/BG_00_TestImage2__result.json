@@ -1,0 +1,718 @@
+{
+ "1": {
+  "id": 1,
+  "name": "side_cover",
+  "visible_px": 364,
+  "verdict": "NOT_VISIBLE_IN_VIEW",
+  "presence": null,
+  "channels": {},
+  "evidence": {},
+  "reason": "only a sliver is visible in the CAD mask (364 px) - too small to judge reliably"
+ },
+ "2": {
+  "id": 2,
+  "name": "box",
+  "visible_px": 2672132,
+  "verdict": "PRESENT",
+  "presence": 1.0,
+  "channels": {
+   "C3_contour": 1.0
+  },
+  "evidence": {
+   "edge_support": 4.35
+  },
+  "reason": "",
+  "reason_ok": "silhouette has edge support"
+ },
+ "3": {
+  "id": 3,
+  "name": "slanted_plate",
+  "visible_px": 0,
+  "verdict": "NOT_VISIBLE_IN_VIEW",
+  "presence": null,
+  "channels": {},
+  "evidence": {},
+  "reason": "not visible from this camera view (0 px in the CAD mask) - cannot be judged"
+ },
+ "4": {
+  "id": 4,
+  "name": "small_washer_2",
+  "visible_px": 0,
+  "verdict": "NOT_VISIBLE_IN_VIEW",
+  "presence": null,
+  "channels": {},
+  "evidence": {},
+  "reason": "not visible from this camera view (0 px in the CAD mask) - cannot be judged"
+ },
+ "5": {
+  "id": 5,
+  "name": "small_washer_1",
+  "visible_px": 0,
+  "verdict": "NOT_VISIBLE_IN_VIEW",
+  "presence": null,
+  "channels": {},
+  "evidence": {},
+  "reason": "not visible from this camera view (0 px in the CAD mask) - cannot be judged"
+ },
+ "6": {
+  "id": 6,
+  "name": "large_washer_5",
+  "visible_px": 13928,
+  "verdict": "PRESENT",
+  "presence": 0.825,
+  "channels": {
+   "C3_contour": 0.464,
+   "C1_host_deviation": 1.0,
+   "C2_sibling_consensus": 0.925
+  },
+  "evidence": {
+   "edge_support": 1.14,
+   "dev_frac": 0.318,
+   "z_mean": 2.13,
+   "tex_ratio": 2.56,
+   "sib_dist": 0.92,
+   "sibs": [
+    7,
+    8,
+    9,
+    10
+   ]
+  },
+  "reason": "",
+  "placement": {
+   "shift_px_full": [
+    -0.0,
+    -0.0
+   ],
+   "magnitude_px_full": 0.0,
+   "tolerance_px_full": 11.7,
+   "shift_pct_of_diameter": 0.0,
+   "assembly": [
+    6,
+    26
+   ],
+   "method": "ecc",
+   "match_score": 1.0,
+   "displaced": false
+  }
+ },
+ "7": {
+  "id": 7,
+  "name": "large_washer_4",
+  "visible_px": 25268,
+  "verdict": "PRESENT",
+  "presence": 0.953,
+  "channels": {
+   "C3_contour": 0.829,
+   "C1_host_deviation": 1.0,
+   "C2_sibling_consensus": 0.98
+  },
+  "evidence": {
+   "edge_support": 1.83,
+   "dev_frac": 0.47,
+   "z_mean": 2.65,
+   "tex_ratio": 2.67,
+   "sib_dist": 0.44,
+   "sibs": [
+    6,
+    8,
+    9,
+    10
+   ]
+  },
+  "reason": "",
+  "placement": {
+   "shift_px_full": [
+    0.0,
+    0.0
+   ],
+   "magnitude_px_full": 0.0,
+   "tolerance_px_full": 14.2,
+   "shift_pct_of_diameter": 0.0,
+   "assembly": [
+    7,
+    25
+   ],
+   "method": "ecc",
+   "match_score": 1.0,
+   "displaced": false
+  }
+ },
+ "8": {
+  "id": 8,
+  "name": "large_washer_3",
+  "visible_px": 12524,
+  "verdict": "PRESENT",
+  "presence": 0.873,
+  "channels": {
+   "C3_contour": 0.548,
+   "C1_host_deviation": 1.0,
+   "C2_sibling_consensus": 0.969
+  },
+  "evidence": {
+   "edge_support": 1.28,
+   "dev_frac": 0.48,
+   "z_mean": 2.59,
+   "tex_ratio": 2.96,
+   "sib_dist": 0.59,
+   "sibs": [
+    6,
+    7,
+    9,
+    10
+   ]
+  },
+  "reason": "",
+  "placement": {
+   "shift_px_full": [
+    0.0,
+    0.0
+   ],
+   "magnitude_px_full": 0.0,
+   "tolerance_px_full": 11.4,
+   "shift_pct_of_diameter": 0.0,
+   "assembly": [
+    8,
+    22
+   ],
+   "method": "ecc",
+   "match_score": 1.0,
+   "displaced": false
+  }
+ },
+ "9": {
+  "id": 9,
+  "name": "large_washer_2",
+  "visible_px": 17088,
+  "verdict": "PRESENT",
+  "presence": 0.941,
+  "channels": {
+   "C3_contour": 0.955,
+   "C1_host_deviation": 1.0,
+   "C2_sibling_consensus": 0.903
+  },
+  "evidence": {
+   "edge_support": 2.42,
+   "dev_frac": 0.719,
+   "z_mean": 3.53,
+   "tex_ratio": 3.14,
+   "sib_dist": 1.02,
+   "sibs": [
+    6,
+    7,
+    8,
+    10
+   ]
+  },
+  "reason": "",
+  "placement": {
+   "shift_px_full": [
+    0.0,
+    -0.0
+   ],
+   "magnitude_px_full": 0.0,
+   "tolerance_px_full": 12.6,
+   "shift_pct_of_diameter": 0.0,
+   "assembly": [
+    9,
+    23
+   ],
+   "method": "ecc",
+   "match_score": 1.0,
+   "displaced": false
+  }
+ },
+ "10": {
+  "id": 10,
+  "name": "large_washer_1",
+  "visible_px": 23416,
+  "verdict": "DISPLACED",
+  "presence": 0.84,
+  "channels": {
+   "C3_contour": 0.625,
+   "C1_host_deviation": 0.926,
+   "C2_sibling_consensus": 0.891
+  },
+  "evidence": {
+   "edge_support": 1.4,
+   "dev_frac": 0.597,
+   "z_mean": 2.54,
+   "tex_ratio": 1.01,
+   "sib_dist": 1.06,
+   "sibs": [
+    6,
+    7,
+    8,
+    9
+   ]
+  },
+  "reason": "present, but ~43 px (16% of assembly diameter) away from its golden position (tol 14 px)",
+  "placement": {
+   "shift_px_full": [
+    13.2,
+    41.2
+   ],
+   "magnitude_px_full": 43.3,
+   "tolerance_px_full": 13.9,
+   "shift_pct_of_diameter": 15.6,
+   "assembly": [
+    10,
+    24
+   ],
+   "method": "edge-centroid (approx.)",
+   "match_score": 0.0,
+   "displaced": true
+  }
+ },
+ "11": {
+  "id": 11,
+  "name": "M10_nuts_5",
+  "visible_px": 0,
+  "verdict": "NOT_VISIBLE_IN_VIEW",
+  "presence": null,
+  "channels": {},
+  "evidence": {},
+  "reason": "not visible from this camera view (0 px in the CAD mask) - cannot be judged"
+ },
+ "12": {
+  "id": 12,
+  "name": "M10_nuts_4",
+  "visible_px": 0,
+  "verdict": "NOT_VISIBLE_IN_VIEW",
+  "presence": null,
+  "channels": {},
+  "evidence": {},
+  "reason": "not visible from this camera view (0 px in the CAD mask) - cannot be judged"
+ },
+ "13": {
+  "id": 13,
+  "name": "M10_nuts_3",
+  "visible_px": 0,
+  "verdict": "NOT_VISIBLE_IN_VIEW",
+  "presence": null,
+  "channels": {},
+  "evidence": {},
+  "reason": "not visible from this camera view (0 px in the CAD mask) - cannot be judged"
+ },
+ "14": {
+  "id": 14,
+  "name": "M10_nuts_2",
+  "visible_px": 0,
+  "verdict": "NOT_VISIBLE_IN_VIEW",
+  "presence": null,
+  "channels": {},
+  "evidence": {},
+  "reason": "not visible from this camera view (0 px in the CAD mask) - cannot be judged"
+ },
+ "15": {
+  "id": 15,
+  "name": "M10_nuts_1",
+  "visible_px": 0,
+  "verdict": "NOT_VISIBLE_IN_VIEW",
+  "presence": null,
+  "channels": {},
+  "evidence": {},
+  "reason": "not visible from this camera view (0 px in the CAD mask) - cannot be judged"
+ },
+ "16": {
+  "id": 16,
+  "name": "M8_nuts_3",
+  "visible_px": 6480,
+  "verdict": "PRESENT",
+  "presence": 0.974,
+  "channels": {
+   "C3_contour": 0.967,
+   "C1_host_deviation": 0.979
+  },
+  "evidence": {
+   "edge_support": 2.55,
+   "dev_frac": 0.913,
+   "z_mean": 4.26,
+   "tex_ratio": 0.69
+  },
+  "reason": "",
+  "placement": {
+   "shift_px_full": [
+    -0.0,
+    0.0
+   ],
+   "magnitude_px_full": 0.0,
+   "tolerance_px_full": 8.0,
+   "shift_pct_of_diameter": 0.0,
+   "assembly": [
+    16,
+    32
+   ],
+   "method": "ecc",
+   "match_score": 1.0,
+   "displaced": false
+  }
+ },
+ "17": {
+  "id": 17,
+  "name": "M8_nuts_6",
+  "visible_px": 0,
+  "verdict": "NOT_VISIBLE_IN_VIEW",
+  "presence": null,
+  "channels": {},
+  "evidence": {},
+  "reason": "not visible from this camera view (0 px in the CAD mask) - cannot be judged"
+ },
+ "18": {
+  "id": 18,
+  "name": "M8_nuts_5",
+  "visible_px": 0,
+  "verdict": "NOT_VISIBLE_IN_VIEW",
+  "presence": null,
+  "channels": {},
+  "evidence": {},
+  "reason": "not visible from this camera view (0 px in the CAD mask) - cannot be judged"
+ },
+ "19": {
+  "id": 19,
+  "name": "M8_nuts_4",
+  "visible_px": 0,
+  "verdict": "NOT_VISIBLE_IN_VIEW",
+  "presence": null,
+  "channels": {},
+  "evidence": {},
+  "reason": "not visible from this camera view (0 px in the CAD mask) - cannot be judged"
+ },
+ "20": {
+  "id": 20,
+  "name": "M8_nuts_1",
+  "visible_px": 0,
+  "verdict": "NOT_VISIBLE_IN_VIEW",
+  "presence": null,
+  "channels": {},
+  "evidence": {},
+  "reason": "not visible from this camera view (0 px in the CAD mask) - cannot be judged"
+ },
+ "21": {
+  "id": 21,
+  "name": "M8_nuts_2",
+  "visible_px": 0,
+  "verdict": "NOT_VISIBLE_IN_VIEW",
+  "presence": null,
+  "channels": {},
+  "evidence": {},
+  "reason": "not visible from this camera view (0 px in the CAD mask) - cannot be judged"
+ },
+ "22": {
+  "id": 22,
+  "name": "hex nut style 1 gradeab_iso-7_BRep_1.019",
+  "visible_px": 20252,
+  "verdict": "PRESENT",
+  "presence": 0.899,
+  "channels": {
+   "C3_contour": 0.657,
+   "C1_host_deviation": 0.999,
+   "C2_sibling_consensus": 0.956
+  },
+  "evidence": {
+   "edge_support": 1.46,
+   "dev_frac": 0.485,
+   "z_mean": 2.84,
+   "tex_ratio": 1.85,
+   "sib_dist": 0.72,
+   "sibs": [
+    23,
+    24,
+    25,
+    26
+   ]
+  },
+  "reason": "",
+  "placement": {
+   "shift_px_full": [
+    0.0,
+    0.0
+   ],
+   "magnitude_px_full": 0.0,
+   "tolerance_px_full": 11.4,
+   "shift_pct_of_diameter": 0.0,
+   "assembly": [
+    8,
+    22
+   ],
+   "method": "ecc",
+   "match_score": 1.0,
+   "displaced": false
+  }
+ },
+ "23": {
+  "id": 23,
+  "name": "hex nut style 1 gradeab_iso-7_BRep_1.020",
+  "visible_px": 24808,
+  "verdict": "PRESENT",
+  "presence": 0.909,
+  "channels": {
+   "C3_contour": 0.681,
+   "C1_host_deviation": 1.0,
+   "C2_sibling_consensus": 0.964
+  },
+  "evidence": {
+   "edge_support": 1.5,
+   "dev_frac": 0.836,
+   "z_mean": 3.84,
+   "tex_ratio": 2.5,
+   "sib_dist": 0.65,
+   "sibs": [
+    22,
+    24,
+    25,
+    26
+   ]
+  },
+  "reason": "",
+  "placement": {
+   "shift_px_full": [
+    0.0,
+    -0.0
+   ],
+   "magnitude_px_full": 0.0,
+   "tolerance_px_full": 12.6,
+   "shift_pct_of_diameter": 0.0,
+   "assembly": [
+    9,
+    23
+   ],
+   "method": "ecc",
+   "match_score": 1.0,
+   "displaced": false
+  }
+ },
+ "24": {
+  "id": 24,
+  "name": "hex nut style 1 gradeab_iso-7_BRep_1.021",
+  "visible_px": 30684,
+  "verdict": "DISPLACED",
+  "presence": 0.905,
+  "channels": {
+   "C3_contour": 0.768,
+   "C1_host_deviation": 0.968,
+   "C2_sibling_consensus": 0.927
+  },
+  "evidence": {
+   "edge_support": 1.68,
+   "dev_frac": 0.858,
+   "z_mean": 3.89,
+   "tex_ratio": 0.9,
+   "sib_dist": 0.91,
+   "sibs": [
+    22,
+    23,
+    25,
+    26
+   ]
+  },
+  "reason": "present, but ~43 px (16% of assembly diameter) away from its golden position (tol 14 px)",
+  "placement": {
+   "shift_px_full": [
+    13.2,
+    41.2
+   ],
+   "magnitude_px_full": 43.3,
+   "tolerance_px_full": 13.9,
+   "shift_pct_of_diameter": 15.6,
+   "assembly": [
+    10,
+    24
+   ],
+   "method": "edge-centroid (approx.)",
+   "match_score": 0.0,
+   "displaced": true
+  }
+ },
+ "25": {
+  "id": 25,
+  "name": "hex nut style 1 gradeab_iso-7_BRep_1.017",
+  "visible_px": 31500,
+  "verdict": "PRESENT",
+  "presence": 0.778,
+  "channels": {
+   "C3_contour": 0.328,
+   "C1_host_deviation": 1.0,
+   "C2_sibling_consensus": 0.945
+  },
+  "evidence": {
+   "edge_support": 0.91,
+   "dev_frac": 0.727,
+   "z_mean": 3.73,
+   "tex_ratio": 2.04,
+   "sib_dist": 0.8,
+   "sibs": [
+    22,
+    23,
+    24,
+    26
+   ]
+  },
+  "reason": "",
+  "placement": {
+   "shift_px_full": [
+    0.0,
+    0.0
+   ],
+   "magnitude_px_full": 0.0,
+   "tolerance_px_full": 14.2,
+   "shift_pct_of_diameter": 0.0,
+   "assembly": [
+    7,
+    25
+   ],
+   "method": "ecc",
+   "match_score": 1.0,
+   "displaced": false
+  }
+ },
+ "26": {
+  "id": 26,
+  "name": "hex nut style 1 gradeab_iso-7_BRep_1.018",
+  "visible_px": 20100,
+  "verdict": "PRESENT",
+  "presence": 0.842,
+  "channels": {
+   "C3_contour": 0.52,
+   "C1_host_deviation": 0.998,
+   "C2_sibling_consensus": 0.923
+  },
+  "evidence": {
+   "edge_support": 1.23,
+   "dev_frac": 0.635,
+   "z_mean": 2.9,
+   "tex_ratio": 1.73,
+   "sib_dist": 0.93,
+   "sibs": [
+    22,
+    23,
+    24,
+    25
+   ]
+  },
+  "reason": "",
+  "placement": {
+   "shift_px_full": [
+    -0.0,
+    -0.0
+   ],
+   "magnitude_px_full": 0.0,
+   "tolerance_px_full": 11.7,
+   "shift_pct_of_diameter": 0.0,
+   "assembly": [
+    6,
+    26
+   ],
+   "method": "ecc",
+   "match_score": 1.0,
+   "displaced": false
+  }
+ },
+ "27": {
+  "id": 27,
+  "name": "hex nut style 1 gradeab_iso-7_BRep_1.003",
+  "visible_px": 3100,
+  "verdict": "PRESENT",
+  "presence": 1.0,
+  "channels": {
+   "C3_contour": 1.0,
+   "C1_host_deviation": 1.0
+  },
+  "evidence": {
+   "edge_support": 4.82,
+   "dev_frac": 1.0,
+   "z_mean": 11.13,
+   "tex_ratio": 4.49
+  },
+  "reason": "",
+  "placement": {
+   "shift_px_full": [
+    -0.0,
+    -0.0
+   ],
+   "magnitude_px_full": 0.0,
+   "tolerance_px_full": 8.0,
+   "shift_pct_of_diameter": 0.0,
+   "assembly": [
+    27
+   ],
+   "method": "ecc",
+   "match_score": 1.0,
+   "displaced": false
+  }
+ },
+ "28": {
+  "id": 28,
+  "name": "hex nut style 1 gradeab_iso-7_BRep_1.004",
+  "visible_px": 0,
+  "verdict": "NOT_VISIBLE_IN_VIEW",
+  "presence": null,
+  "channels": {},
+  "evidence": {},
+  "reason": "not visible from this camera view (0 px in the CAD mask) - cannot be judged"
+ },
+ "29": {
+  "id": 29,
+  "name": "hex nut style 1 gradeab_iso-7_BRep_1.001",
+  "visible_px": 0,
+  "verdict": "NOT_VISIBLE_IN_VIEW",
+  "presence": null,
+  "channels": {},
+  "evidence": {},
+  "reason": "not visible from this camera view (0 px in the CAD mask) - cannot be judged"
+ },
+ "30": {
+  "id": 30,
+  "name": "hex nut style 1 gradeab_iso-7_BRep_1.002",
+  "visible_px": 0,
+  "verdict": "NOT_VISIBLE_IN_VIEW",
+  "presence": null,
+  "channels": {},
+  "evidence": {},
+  "reason": "not visible from this camera view (0 px in the CAD mask) - cannot be judged"
+ },
+ "31": {
+  "id": 31,
+  "name": "hex nut style 1 gradeab_iso-7_BRep_1.027",
+  "visible_px": 0,
+  "verdict": "NOT_VISIBLE_IN_VIEW",
+  "presence": null,
+  "channels": {},
+  "evidence": {},
+  "reason": "not visible from this camera view (0 px in the CAD mask) - cannot be judged"
+ },
+ "32": {
+  "id": 32,
+  "name": "hex nut style 1 gradeab_iso-7_BRep_1.028",
+  "visible_px": 5564,
+  "verdict": "PRESENT",
+  "presence": 0.999,
+  "channels": {
+   "C3_contour": 0.998,
+   "C1_host_deviation": 1.0
+  },
+  "evidence": {
+   "edge_support": 3.75,
+   "dev_frac": 0.79,
+   "z_mean": 4.46,
+   "tex_ratio": 3.62
+  },
+  "reason": "",
+  "placement": {
+   "shift_px_full": [
+    -0.0,
+    0.0
+   ],
+   "magnitude_px_full": 0.0,
+   "tolerance_px_full": 8.0,
+   "shift_pct_of_diameter": 0.0,
+   "assembly": [
+    16,
+    32
+   ],
+   "method": "ecc",
+   "match_score": 1.0,
+   "displaced": false
+  }
+ }
+}

@@ -1,0 +1,33 @@
+id,name,verdict,presence,visible_px,reason,C1_host_deviation,C2_sibling_consensus,C3_contour
+1,side_cover,NOT_VISIBLE_IN_VIEW,,364,only a sliver is visible in the CAD mask (364 px) - too small to judge reliably,,,
+2,box,PRESENT,1.0,2672132,,,,1.0
+3,slanted_plate,NOT_VISIBLE_IN_VIEW,,0,not visible from this camera view (0 px in the CAD mask) - cannot be judged,,,
+4,small_washer_2,NOT_VISIBLE_IN_VIEW,,0,not visible from this camera view (0 px in the CAD mask) - cannot be judged,,,
+5,small_washer_1,NOT_VISIBLE_IN_VIEW,,0,not visible from this camera view (0 px in the CAD mask) - cannot be judged,,,
+6,large_washer_5,PRESENT,0.825,13928,,1.0,0.925,0.464
+7,large_washer_4,PRESENT,0.953,25268,,1.0,0.98,0.829
+8,large_washer_3,PRESENT,0.873,12524,,1.0,0.969,0.548
+9,large_washer_2,PRESENT,0.941,17088,,1.0,0.903,0.955
+10,large_washer_1,DISPLACED,0.84,23416,"present, but ~43 px (16% of assembly diameter) away from its golden position (tol 14 px)",0.926,0.891,0.625
+11,M10_nuts_5,NOT_VISIBLE_IN_VIEW,,0,not visible from this camera view (0 px in the CAD mask) - cannot be judged,,,
+12,M10_nuts_4,NOT_VISIBLE_IN_VIEW,,0,not visible from this camera view (0 px in the CAD mask) - cannot be judged,,,
+13,M10_nuts_3,NOT_VISIBLE_IN_VIEW,,0,not visible from this camera view (0 px in the CAD mask) - cannot be judged,,,
+14,M10_nuts_2,NOT_VISIBLE_IN_VIEW,,0,not visible from this camera view (0 px in the CAD mask) - cannot be judged,,,
+15,M10_nuts_1,NOT_VISIBLE_IN_VIEW,,0,not visible from this camera view (0 px in the CAD mask) - cannot be judged,,,
+16,M8_nuts_3,PRESENT,0.974,6480,,0.979,,0.967
+17,M8_nuts_6,NOT_VISIBLE_IN_VIEW,,0,not visible from this camera view (0 px in the CAD mask) - cannot be judged,,,
+18,M8_nuts_5,NOT_VISIBLE_IN_VIEW,,0,not visible from this camera view (0 px in the CAD mask) - cannot be judged,,,
+19,M8_nuts_4,NOT_VISIBLE_IN_VIEW,,0,not visible from this camera view (0 px in the CAD mask) - cannot be judged,,,
+20,M8_nuts_1,NOT_VISIBLE_IN_VIEW,,0,not visible from this camera view (0 px in the CAD mask) - cannot be judged,,,
+21,M8_nuts_2,NOT_VISIBLE_IN_VIEW,,0,not visible from this camera view (0 px in the CAD mask) - cannot be judged,,,
+22,hex nut style 1 gradeab_iso-7_BRep_1.019,PRESENT,0.899,20252,,0.999,0.956,0.657
+23,hex nut style 1 gradeab_iso-7_BRep_1.020,PRESENT,0.909,24808,,1.0,0.964,0.681
+24,hex nut style 1 gradeab_iso-7_BRep_1.021,DISPLACED,0.905,30684,"present, but ~43 px (16% of assembly diameter) away from its golden position (tol 14 px)",0.968,0.927,0.768
+25,hex nut style 1 gradeab_iso-7_BRep_1.017,PRESENT,0.778,31500,,1.0,0.945,0.328
+26,hex nut style 1 gradeab_iso-7_BRep_1.018,PRESENT,0.842,20100,,0.998,0.923,0.52
+27,hex nut style 1 gradeab_iso-7_BRep_1.003,PRESENT,1.0,3100,,1.0,,1.0
+28,hex nut style 1 gradeab_iso-7_BRep_1.004,NOT_VISIBLE_IN_VIEW,,0,not visible from this camera view (0 px in the CAD mask) - cannot be judged,,,
+29,hex nut style 1 gradeab_iso-7_BRep_1.001,NOT_VISIBLE_IN_VIEW,,0,not visible from this camera view (0 px in the CAD mask) - cannot be judged,,,
+30,hex nut style 1 gradeab_iso-7_BRep_1.002,NOT_VISIBLE_IN_VIEW,,0,not visible from this camera view (0 px in the CAD mask) - cannot be judged,,,
+31,hex nut style 1 gradeab_iso-7_BRep_1.027,NOT_VISIBLE_IN_VIEW,,0,not visible from this camera view (0 px in the CAD mask) - cannot be judged,,,
+32,hex nut style 1 gradeab_iso-7_BRep_1.028,PRESENT,0.999,5564,,1.0,,0.998

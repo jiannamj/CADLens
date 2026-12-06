@@ -1,0 +1,7 @@
+{
+  "_note": "Ground truth derived programmatically: each test image was pixel-diffed against BG_00.png and the changed region mapped onto the CAD mask IDs.",
+  "BG_00":           {"absent": [],       "displaced": []},
+  "BG_00_TestImage": {"absent": [10, 24], "displaced": [],       "edit": "top-right washer + bolt head erased (plate painted over)"},
+  "BG_00_TestImage2":{"absent": [],       "displaced": [10, 24], "edit": "top-right washer + bolt head moved/rotated (~20-40 px)"},
+  "BG_00_TestImage3":{"absent": [25],     "displaced": [],       "edit": "top-left bolt head scribbled over (washer left intact)"}
+}

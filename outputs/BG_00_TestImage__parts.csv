@@ -1,0 +1,33 @@
+id,name,verdict,presence,visible_px,reason,C1_host_deviation,C2_sibling_consensus,C3_contour
+1,side_cover,NOT_VISIBLE_IN_VIEW,,364,only a sliver is visible in the CAD mask (364 px) - too small to judge reliably,,,
+2,box,PRESENT,1.0,2672132,,,,1.0
+3,slanted_plate,NOT_VISIBLE_IN_VIEW,,0,not visible from this camera view (0 px in the CAD mask) - cannot be judged,,,
+4,small_washer_2,NOT_VISIBLE_IN_VIEW,,0,not visible from this camera view (0 px in the CAD mask) - cannot be judged,,,
+5,small_washer_1,NOT_VISIBLE_IN_VIEW,,0,not visible from this camera view (0 px in the CAD mask) - cannot be judged,,,
+6,large_washer_5,PRESENT,0.826,13928,,1.0,0.925,0.466
+7,large_washer_4,PRESENT,0.954,25268,,1.0,0.98,0.831
+8,large_washer_3,PRESENT,0.875,12524,,1.0,0.971,0.55
+9,large_washer_2,PRESENT,0.944,17088,,1.0,0.908,0.956
+10,large_washer_1,ABSENT,0.031,23416,no evidence on any channel - nothing is mounted at the expected location,0.08,0.014,0.056
+11,M10_nuts_5,NOT_VISIBLE_IN_VIEW,,0,not visible from this camera view (0 px in the CAD mask) - cannot be judged,,,
+12,M10_nuts_4,NOT_VISIBLE_IN_VIEW,,0,not visible from this camera view (0 px in the CAD mask) - cannot be judged,,,
+13,M10_nuts_3,NOT_VISIBLE_IN_VIEW,,0,not visible from this camera view (0 px in the CAD mask) - cannot be judged,,,
+14,M10_nuts_2,NOT_VISIBLE_IN_VIEW,,0,not visible from this camera view (0 px in the CAD mask) - cannot be judged,,,
+15,M10_nuts_1,NOT_VISIBLE_IN_VIEW,,0,not visible from this camera view (0 px in the CAD mask) - cannot be judged,,,
+16,M8_nuts_3,PRESENT,0.975,6480,,0.98,,0.968
+17,M8_nuts_6,NOT_VISIBLE_IN_VIEW,,0,not visible from this camera view (0 px in the CAD mask) - cannot be judged,,,
+18,M8_nuts_5,NOT_VISIBLE_IN_VIEW,,0,not visible from this camera view (0 px in the CAD mask) - cannot be judged,,,
+19,M8_nuts_4,NOT_VISIBLE_IN_VIEW,,0,not visible from this camera view (0 px in the CAD mask) - cannot be judged,,,
+20,M8_nuts_1,NOT_VISIBLE_IN_VIEW,,0,not visible from this camera view (0 px in the CAD mask) - cannot be judged,,,
+21,M8_nuts_2,NOT_VISIBLE_IN_VIEW,,0,not visible from this camera view (0 px in the CAD mask) - cannot be judged,,,
+22,hex nut style 1 gradeab_iso-7_BRep_1.019,PRESENT,0.885,20252,,0.999,0.927,0.659
+23,hex nut style 1 gradeab_iso-7_BRep_1.020,PRESENT,0.882,24808,,1.0,0.905,0.684
+24,hex nut style 1 gradeab_iso-7_BRep_1.021,ABSENT,0.015,30684,no evidence on any channel - nothing is mounted at the expected location,0.086,0.003,0.05
+25,hex nut style 1 gradeab_iso-7_BRep_1.017,PRESENT,0.792,31500,,1.0,0.978,0.329
+26,hex nut style 1 gradeab_iso-7_BRep_1.018,PRESENT,0.863,20100,,0.998,0.967,0.522
+27,hex nut style 1 gradeab_iso-7_BRep_1.003,PRESENT,1.0,3100,,1.0,,1.0
+28,hex nut style 1 gradeab_iso-7_BRep_1.004,NOT_VISIBLE_IN_VIEW,,0,not visible from this camera view (0 px in the CAD mask) - cannot be judged,,,
+29,hex nut style 1 gradeab_iso-7_BRep_1.001,NOT_VISIBLE_IN_VIEW,,0,not visible from this camera view (0 px in the CAD mask) - cannot be judged,,,
+30,hex nut style 1 gradeab_iso-7_BRep_1.002,NOT_VISIBLE_IN_VIEW,,0,not visible from this camera view (0 px in the CAD mask) - cannot be judged,,,
+31,hex nut style 1 gradeab_iso-7_BRep_1.027,NOT_VISIBLE_IN_VIEW,,0,not visible from this camera view (0 px in the CAD mask) - cannot be judged,,,
+32,hex nut style 1 gradeab_iso-7_BRep_1.028,PRESENT,0.999,5564,,1.0,,0.998
